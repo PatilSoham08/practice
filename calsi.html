@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Calculator</title>
+
+  <style>
+    /* Page background and centering the calculator box */
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background: linear-gradient(135deg, #6a11cb, #2575fc);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+
+    /* The white card that holds the calculator */
+    .box {
+      background: #ffffff;
+      border-radius: 16px;
+      width: 300px;
+      padding: 30px;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+    }
+
+    /* Title styling */
+    h2 {
+      text-align: center;
+      color: #333;
+      margin-top: 0;
+    }
+
+    /* Small text labels above input boxes */
+    label {
+      font-size: 14px;
+      color: #555;
+    }
+
+    /* Number input boxes */
+    input[type="number"] {
+      width: 100%;
+      padding: 10px;
+      margin: 6px 0 16px 0;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-size: 15px;
+      box-sizing: border-box;
+    }
+
+    /* Highlight input box border when clicked */
+    input[type="number"]:focus {
+      outline: none;
+      border-color: #6a11cb;
+    }
+
+    /* Row that holds the +, -, *, / buttons */
+    .ops {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 20px;
+    }
+
+    /* Operator buttons */
+    .ops button {
+      flex: 1;
+      margin: 0 4px;
+      padding: 10px 0;
+      font-size: 18px;
+      border: none;
+      border-radius: 8px;
+      background: #6a11cb;
+      color: white;
+      cursor: pointer;
+      transition: background 0.2s ease;
+    }
+
+    /* Button color change on hover */
+    .ops button:hover {
+      background: #2575fc;
+    }
+
+    /* Result box at the bottom */
+    input#result {
+      width: 100%;
+      padding: 10px;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+      background: #f4f4f9;
+      font-size: 16px;
+      font-weight: bold;
+      text-align: center;
+      box-sizing: border-box;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Main calculator card -->
+  <div class="box">
+
+    <!-- Title -->
+    <h2>Calculator</h2>
+
+    <!-- First number input -->
+    <label>Enter Number 1</label>
+    <input type="number" id="num1">
+
+    <!-- Second number input -->
+    <label>Enter Number 2</label>
+    <input type="number" id="num2">
+
+    <!-- Operator buttons: clicking one triggers the calculation -->
+    <div class="ops">
+      <button id="btnAdd">+</button>
+      <button id="btnSub">−</button>
+      <button id="btnMul">×</button>
+      <button id="btnDiv">÷</button>
+    </div>
+
+    <!-- Result box, filled in by the script, not editable by the user -->
+    <input type="text" id="result" readonly placeholder="Result">
+
+  </div>
+
+  <!-- Compiled JavaScript file (created from calculator.ts using tsc) -->
+  <script src="casli.js"></script>
+
+</body>
+</html>
